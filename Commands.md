@@ -2,7 +2,7 @@
 
 ## Player Commands
 
-- `/menu`, `/smpmenu` - opens the main player menu with Reliquary, mythics, bosses, powers, team vault, enchants, and wiki links.
+- `/menu`, `/smpmenu` - opens the main player menu with Reliquary, mythics, bosses, powers, leaderboards, team vault, enchants, and wiki links.
 - `/reliquary`, `/lrecipe`, `/lrecipes` - opens the item and recipe guide.
 - `/mythics`, `/mythicfusions`, `/mythicnexus`, `/nexus` - opens Mythic Nexus recipes.
 - `/enchants` - opens the custom enchant guide menu.
