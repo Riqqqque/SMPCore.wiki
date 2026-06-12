@@ -21,8 +21,9 @@ Recipe detail pages have a `Craft From Inventory` button for normal custom items
 
 ## Utility Relics
 
+- `Awakening Table` - dropped by Aurelion the Rift Seraph. The default drop chance is 50%, controlled by `awakening-table.rift-seraph-drop-chance` in `config.yml`. Use `/bossrituals`, open Aurelion the Rift Seraph, and build the End-only Rift Coronation shrine to summon the boss.
 - `Orb of the Mystics` - stackable single-use Enderman drop that summons a random legendary altar. The caller has a 1-hour cooldown.
-- `Ancient Scroll` - rerolls a player's superpower and avoids giving back the same current power.
+- `Ancient Scroll` - rerolls a player's superpower and avoids giving back the same current power. It can be upgraded in an Awakening Table with 1 Nether Star. A successful upgraded scroll lets the player choose a non-Mortal power from a menu; a failed upgrade destroys the scroll.
 - `Talisman of Sustenance` - passive inventory talisman that restores health and hunger over time.
 
 ## Item Rarity Theme
@@ -73,11 +74,11 @@ Custom items are allowed to feel powerful, but the plugin tries to avoid one-cli
 
 ## Legendary Limits
 
-Exclusive legendary relics are tracked while held by players, stored in ender chests, stored in plugin team vaults, or nested inside backpacks/shulker-style containers that the plugin can safely inspect. If a team stores something like `Siegebreaker Pick` in `/tvault`, the altar system still treats that legendary as existing and will not roll another copy.
+Exclusive legendary relics are tracked while held by players, nested inside backpacks/shulker-style containers that the plugin can safely inspect, found in loaded world containers, dropped as items, or displayed in item frames. They cannot be stored in ender chests or team vaults. If an older protected relic somehow shows up there, the plugin moves it back to the player opening that storage and saves the cleaned vault when needed. Once one is created or discovered, that legendary ID is permanently locked out of future altar rolls.
 
 ## Mythic Nexus Fusions
 
-Mythic fusions are made in the Mythic Forge with two source relics and the required catalyst. Mythics stay unique like other top-end relics.
+Mythic fusions are made in the Mythic Forge with two source relics and the required catalyst. Mythics stay unique like other top-end relics. The two source legendaries are permanently retired from future altar rolls once the mythic is created. Open `/mythics` and click any fusion to see the exact source relics, Ascendant Core requirement, and forge steps.
 
 - `Gilded Sovereign` = Emerald Blade + Divine Axe Rhitta.
 - `Soulrender` = Wither Blade + Executioner Blade.

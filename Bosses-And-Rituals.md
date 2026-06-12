@@ -263,6 +263,8 @@ End Stone Bricks Purpur Block End Stone Bricks
 
 Rewards: 2 Rift Lens, 30% Void Halo, 50% Awakening Table. XP: 600.
 
+Awakening Table note: this boss is the normal player source for Awakening Tables. The chance is controlled by `awakening-table.rift-seraph-drop-chance` in `config.yml`.
+
 ### Nereida the Abyss Mother - Abyssal Baptism
 
 Nereida is a drowned boss that turns water and rain into pressure. Phase two gains stronger waves and water-based regeneration.
