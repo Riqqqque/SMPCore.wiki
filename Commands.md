@@ -10,9 +10,13 @@
 - `/bossbrews`, `/bosspotions`, `/brews` - opens the boss-material potion guide.
 - `/leaderboards`, `/leaderboard`, `/lb`, `/topstats` - opens persistent server leaderboards.
 - `/wiki`, `/guide`, `/smpwiki` - shows the clickable wiki link.
-- `/team` - team commands. Leaders can use `/team color <color>` and `/team rename "new name"`.
+- `/team` - team commands. Leaders can use `/team color <color>`, `/team rename "new name"`, and `/team ally ...`.
 - `/tvault`, `/teamvault` - opens team vault storage.
-- `/teamglow`, `/allyglow`, `/teammateglow` - privately highlights only your teammates for your client.
+- `/team ally add <team>` - request an alliance with another team. Owner only.
+- `/team ally accept <team>` or `/team ally deny <team>` - accept or deny an alliance request. Owner only.
+- `/team ally remove <team>` - end an alliance. Owner only.
+- `/team allies` - view current allied teams and pending alliance requests.
+- `/teamglow`, `/allyglow`, `/teammateglow` - privately highlights teammates and allied teams for your client.
 - `/powerinfo` - opens superpower information.
 - `/stormcaller on|off|toggle|status` - Stormcaller-only lightning strike toggle.
 - `/home`, `/sethome`, `/delhome`, `/homes` - home system.
