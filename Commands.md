@@ -10,6 +10,7 @@
 - `/bossbrews`, `/bosspotions`, `/brews` - opens the boss-material potion guide.
 - `/leaderboards`, `/leaderboard`, `/lb`, `/topstats` - opens persistent server leaderboards.
 - `/wiki`, `/guide`, `/smpwiki` - shows the clickable wiki link.
+- `/shops`, `/shop` - shows how to create chest-based player shops. OPs and `smpcore.shop.admin` also see admin-shop setup help.
 - `/team` - team commands. Leaders can use `/team color <color>`, `/team rename "new name"`, and `/team ally ...`.
 - `/tvault`, `/teamvault` - opens team vault storage.
 - `/team ally add <team>` - request an alliance with another team. Owner only.
