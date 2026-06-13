@@ -50,6 +50,11 @@
 - `/admin reward <player>` - give a reward soul lantern.
 - `/admin reward revoke <player>` - revoke reward lantern usage privilege.
 - `/announce <message>` - console-safe server announcement.
+- `/spawnprotect` - show spawn protection status.
+- `/spawnprotect allow <player>` - let a non-OP player build and edit inside protected spawn.
+- `/spawnprotect remove <player>` - remove a player from the spawn build allowlist.
+- `/spawnprotect radius <blocks>` - change the protected spawn radius.
+- `/spawnprotect on` or `/spawnprotect off` - enable or disable spawn protection.
 - `/startsmp [graceMinutes]` - expands the world border and starts grace timing. The optional number controls PvP grace for this launch.
 - `/startsmp reset` - resets the start state.
 - `/startsmp lock` - puts the world back into the pre-start lockdown.
