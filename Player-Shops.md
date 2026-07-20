@@ -33,6 +33,8 @@ Inside a rented market stall, signs can only be attached directly to a chest or 
 
 Use `chest` for custom, renamed, enchanted, or damaged items. It records the exact sample item. Legendary items cannot be sold through player shops.
 
+Enchanted-book shops show the book's enchantment and level on line 2. Books with several stored enchants show the first enchant plus the number of additional enchants. Existing generic `Enchanted Book` signs refresh the next time someone right-clicks them.
+
 ## Currencies
 
 Shops accept plain vanilla coal, copper ingots, iron ingots, gold ingots, redstone, lapis, emeralds, diamonds, netherite ingots, or Essence.
