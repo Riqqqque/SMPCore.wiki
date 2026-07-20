@@ -106,6 +106,7 @@ Custom items are allowed to feel powerful, but the plugin tries to avoid one-cli
 ## Legendary Relic Notes
 
 - `Mjolnir` - every hit calls lightning and adds bonus mace damage. When Thunder Strike is off cooldown, the hit also deals configurable true damage that ignores armor. By default this is 3 hearts of true damage every 12 seconds.
+- `Warden Blade` - its listed 8 damage is the unmodified base hit. Sharpness, Strength, reforges, Veilshift Orbs, awakening, and corruption stack normally. Sound Wave remains a separate 4.5-heart true-damage ability.
 
 ## Legendary Limits
 
