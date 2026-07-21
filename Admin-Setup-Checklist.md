@@ -163,7 +163,7 @@ Launch access and season start are separate.
 
 `/startsmp` sends the Season of the Veil introduction to everyone, removes the personal barrier, begins PvP grace, schedules the Nether for real Day 3, and the End for real Day 5. A positive `smp-start.nether-unlock-at` or `smp-start.end-unlock-at` UTC epoch-millisecond value overrides the matching day-based time. Scheduled openings announce themselves automatically.
 
-For the current season, `smp-start.end-unlock-at` is `1784674800000`: July 21, 2026 at 5:00 PM America/Denver, or 11:00 PM UTC.
+For the current season, `smp-start.end-unlock-at` is `1784682000000`: July 21, 2026 at 7:00 PM America/Denver, or July 22 at 1:00 AM UTC.
 
 ## 10. Final smoke test
 
