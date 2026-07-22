@@ -96,6 +96,7 @@ Look directly at a block within eight blocks and use:
 - `/tavernadmin list`
 - `/tavernadmin leaderboard spawn <slots|cards|darts>` - spawns that game's top-10 wins-and-playtime board 2.25 blocks above you and replaces only that game's older board.
 - `/tavernadmin leaderboard remove` - removes the nearest tavern leaderboard within six blocks.
+- `/tavernadmin sober <player>` - forcibly clears tavern intoxication and nausea if sleep cleanup ever needs staff help.
 
 Each game has one independent champions board showing wins and time played together. Rankings refresh every minute. Game playtime includes time spent waiting in a card lobby and ends safely when a player leaves or disconnects.
 

@@ -156,6 +156,7 @@ Run the root without a subcommand for its usage. See [NPC Directory](NPC-Directo
 - `/tavernadmin remove <type>` and `/tavernadmin list` - station maintenance.
 - `/tavernadmin leaderboard spawn <slots|cards|darts>` - place one game's physical board.
 - `/tavernadmin leaderboard remove` - remove the nearest tavern board.
+- `/tavernadmin sober <player>` - clear tavern intoxication and nausea without granting a morning drink buff.
 
 ### Market stalls and shops
 
