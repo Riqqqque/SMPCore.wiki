@@ -172,6 +172,7 @@ Run the root without a subcommand for its usage. See [NPC Directory](NPC-Directo
 ### Items, Essence, and recovery
 
 - `/customitem give <item> [player]` - custom utility, boss trophy, and Veil items.
+- `/customitem give veinwake_pick <player>` - give an audited Veinwake Pick to an online player.
 - `/legendary give <item> [player]` - legendary test item.
 - `/reforger spawn|remove|list|refresh` and `/reforger stone [player]` - Brannik and test stones.
 - `/priest spawn|remove|list|refresh` - Father Aldren.
