@@ -15,7 +15,18 @@ SMPCore uses confirmations, escrow, recovery journals, and exact death snapshots
 
 Never place a backpack inside another backpack. Never try to stack them. Close the backpack before moving, dropping, trading, labeling, upgrading, dying intentionally, or changing servers.
 
-While a backpack is open, the source item is sealed to that session. Contents are written to a disk recovery journal before the GUI is exposed and autosaved while open. If the source moves unexpectedly or the server stops, the next safe recovery returns one canonical copy with the saved contents rather than overwriting it. After a successful save, the newest verified recovery record is retained as a rolling staff recovery copy.
+While a backpack is open, the source item is sealed to that session. Contents are written to a disk recovery journal before the GUI is exposed and autosaved while open. If the source moves unexpectedly or the server stops, the next safe recovery returns one canonical copy with the saved contents rather than overwriting it.
+
+Every successful session also keeps a temporary rolling history under `plugins/SMPCore/backpack-history/`. It retains up to five verified states per backpack for 14 days, with a hard cap of 100 snapshots per player. Rapid menu actions are coalesced, unchanged payloads do not write again, and cleanup happens only when that backpack is saved or staff use a recovery command. There is no repeating world or inventory scan.
+
+Staff recovery commands:
+
+- `/backpackadmin list <player> [page]` - list available snapshot IDs, times, and item counts.
+- `/backpackadmin view <player> [latest|id]` - show the exact summarized contents.
+- `/backpackadmin restore <player> [latest|id]` - prepare a guarded restore.
+- `/backpackadmin confirm` or `/backpackadmin cancel` - finish or abandon it within 60 seconds.
+
+The player must be online with the matching physical backpack in their inventory or ender chest. Restores refuse missing or duplicated shells, back up the backpack's current state first, replace the matching bag instead of creating a second copy, force-save the player, and consume the selected snapshot after success.
 
 If you see a backpack safety error, close the menu and stop moving the item. The refusal is protecting the stored contents.
 
