@@ -174,6 +174,7 @@ Run the root without a subcommand for its usage. See [NPC Directory](NPC-Directo
 - `/customitem give <item> [player]` - custom utility, boss trophy, and Veil items.
 - `/customitem give veinwake_pick <player>` - give an audited Veinwake Pick to an online player.
 - `/backpackadmin list|view|restore ...` and `/backpackadmin confirm|cancel` - inspect and safely restore bounded backpack snapshots.
+- `/itemrecovery list|view|restore ...` and `/itemrecovery confirm|cancel` - inspect and restore one verified item from a risky custom-inventory record.
 - `/legendary give <item> [player]` - legendary test item.
 - `/reforger spawn|remove|list|refresh` and `/reforger stone [player]` - Brannik and test stones.
 - `/priest spawn|remove|list|refresh` - Father Aldren.

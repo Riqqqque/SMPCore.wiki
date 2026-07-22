@@ -30,6 +30,23 @@ The player must be online with the matching physical backpack in their inventory
 
 If you see a backpack safety error, close the menu and stop moving the item. The refusal is protecting the stored contents.
 
+## Custom inventory recovery
+
+The Awakening Table, Bedrock custom anvil, Corruption Table, Reforge station, Runic Loom, Fate Crucible, Mythic Forge, team vaults, and Salvaging Depots record exact copies of items involved in risky inventory moves. This is a staff safety net for a confirmed menu bug, not a normal rollback feature.
+
+Records are event-driven. Rapid clicks are combined for half a second, unchanged batches are skipped, and disk writes run on one bounded background writer. There is no repeating player, world, container, or tick scan. Each player keeps at most 50 records for 14 days, with a 128 MiB hard storage cap. Older records remove themselves when new records are saved or staff inspect the history.
+
+Staff recovery flow:
+
+1. `/itemrecovery list <player> [page]`
+2. `/itemrecovery view <player> <latest|id>`
+3. Confirm the numbered item is actually missing.
+4. Have the player close every inventory, clear their cursor, and leave one completely empty inventory slot.
+5. `/itemrecovery restore <player> <id> <item-number>`
+6. Review the warning, then `/itemrecovery confirm` within 60 seconds.
+
+Every numbered item is single-use. Delivery is journaled before the item enters the player's inventory and reconciles automatically after an interrupted save or restart. Identical copies recorded within the same five-minute transaction window retire together, preventing the same moved stack from being recovered through adjacent snapshots. Backpacks are refused here and must use `/backpackadmin` so their storage identity cannot be duplicated. The system deliberately does not snapshot button-only menus or duplicate the escrow files already used by gambling and wagering.
+
 ## Drop Safety
 
 Drop Safety is on by default. Important SMPCore items require two matching drop presses within five seconds. The first press is cancelled; the second confirms.
