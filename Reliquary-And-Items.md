@@ -1,5 +1,11 @@
 # Reliquary and Items
 
+## The First Dragon's Sigil
+
+The first player to claim the season's Dragon Egg may receive **The First Dragon's Sigil** from staff. It is a bound cosmetic Mythic Relic with a unique Java and Bedrock texture. Right-clicking it plays the **Firstflight** dragon-wing celebration; it grants no combat advantage and has a 30-second cooldown.
+
+Staff command: `/customitem give first_dragon_sigil <player>`
+
 The Reliquary is the central player-facing menu for custom items.
 
 Open it with:
