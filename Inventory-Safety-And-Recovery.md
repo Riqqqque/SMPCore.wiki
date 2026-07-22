@@ -11,10 +11,11 @@ SMPCore uses confirmations, escrow, recovery journals, and exact death snapshots
 - Right-click to open.
 - `/backpack label <text>` adds a 1-24 character suffix for organization.
 - `/backpack clear` removes the suffix.
+- Every physical backpack has its own saved inventory. The same ender chest can be exposed through more than one server-side wrapper; SMPCore recognizes those wrappers as one storage instead of treating the backpack as a copy. A genuinely copied backpack ID is still separated and its copied payload is neutralized to block duplication while the canonical backpack remains intact.
 
 Never place a backpack inside another backpack. Never try to stack them. Close the backpack before moving, dropping, trading, labeling, upgrading, dying intentionally, or changing servers.
 
-While a backpack is open, the source item is sealed to that session. Contents are written to a disk recovery journal before the GUI is exposed and autosaved while open. If the source moves unexpectedly or the server stops, the next safe recovery returns one canonical copy with the saved contents rather than overwriting it.
+While a backpack is open, the source item is sealed to that session. Contents are written to a disk recovery journal before the GUI is exposed and autosaved while open. If the source moves unexpectedly or the server stops, the next safe recovery returns one canonical copy with the saved contents rather than overwriting it. After a successful save, the newest verified recovery record is retained as a rolling staff recovery copy.
 
 If you see a backpack safety error, close the menu and stop moving the item. The refusal is protecting the stored contents.
 
