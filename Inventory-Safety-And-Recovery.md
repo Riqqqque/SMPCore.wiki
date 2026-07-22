@@ -47,6 +47,14 @@ Staff recovery flow:
 
 Every numbered item is single-use. Delivery is journaled before the item enters the player's inventory and reconciles automatically after an interrupted save or restart. Identical copies recorded within the same five-minute transaction window retire together, preventing the same moved stack from being recovered through adjacent snapshots. Backpacks are refused here and must use `/backpackadmin` so their storage identity cannot be duplicated. The system deliberately does not snapshot button-only menus or duplicate the escrow files already used by gambling and wagering.
 
+## Team vaults and full backpacks
+
+A team vault has 54 slots. Every slot may hold an Expanded Backpack with 54 filled slots, for up to 2,916 stored item slots. Backpacks still cannot contain other backpacks, so storage cannot recurse forever.
+
+Normal full backpacks are supported. SMPCore checks the complete serialized vault before an insertion finishes, keeps database writes off the server thread, and saves the previous vault row as an atomic rollback snapshot. If the live row is malformed, the plugin uses the verified rollback instead of opening an empty vault and overwriting the original data.
+
+Minecraft has a network-packet ceiling even when SQLite has plenty of room. Items with pathological amounts of embedded book, container, or component data are refused before they move into shared storage. The refusal leaves both the item and the last saved vault untouched; ordinary survival items and normal custom gear are far below this guard.
+
 ## Drop Safety
 
 Drop Safety is on by default. Important SMPCore items require two matching drop presses within five seconds. The first press is cancelled; the second confirms.
@@ -57,6 +65,7 @@ Open `/settings` to toggle it. Confirmed ground items have a 3-second player-pic
 
 On a real death, the plugin searches nearby safe ground and stores drops in a protected death chest for 90 minutes by default.
 
+- Regular-world PvP deaths create a chest too, including deaths caused by a teammate. No-loss duels and Boss Dungeon fights keep inventory instead.
 - The location is sent in chat and written on a note.
 - Large deaths can use a double chest.
 - The chest disappears when empty.
@@ -107,4 +116,4 @@ Contact staff before doing more item movement if:
 - A custom item's identity, lore, or modifiers suddenly reset.
 - The same tracked legendary appears in two locations.
 
-Staff can inspect item history with `/itemaudit <player> [item]` and death records with `/deathinventory`. Audit alerts do not delete items automatically.
+Staff can inspect item history with `/itemaudit <player> [item]` and death records with `/deathinventory`. Audit alerts do not delete items automatically. Rare Double Jump books keep their acquisition and consumption trail, while ordinary backpack handoffs are intentionally not recorded as suspicious transfers.
