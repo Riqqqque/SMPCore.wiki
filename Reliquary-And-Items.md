@@ -1,5 +1,7 @@
 # Reliquary and Items
 
+The Legendaries wing shows live server availability. Each legendary is marked as available or already crafted, and claimed entries show the team currently associated with the claim. If that team no longer exists, the original player or an unknown/disbanded label is shown instead.
+
 ## The First Dragon's Sigil
 
 The first player to claim the season's Dragon Egg may receive **The First Dragon's Sigil** from staff. It is a bound Mythic Relic with a unique Java and Bedrock texture.
