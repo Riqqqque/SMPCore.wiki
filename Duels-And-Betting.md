@@ -18,7 +18,7 @@ Rounds also start at 20 hunger, 5 saturation, and zero carried exhaustion. After
 - Every round lasts 2 minutes 30 seconds. A knocked-out teammate spectates until the next round. Eliminating the whole opposing team wins the round; a timeout compares team damage dealt, then average remaining team health.
 - Use `/duel spectate` to watch the active match and `/duel leave` to return. Spectators can move up to 29 blocks from the configured viewing point, but cannot fly underground or leave the viewing area.
 
-Elytras, external storage, item dropping, arena escapes, and unrelated commands are disabled during a match. TNT, wind charges, cobwebs, crystals, anchors, buckets, and ordinary temporary PvP blocks can be used. TNT still hurts fighters but never damages the arena. Water, lava, temporary blocks, projectiles, and explosives are cleared after every round.
+Elytras, external storage, item dropping, arena escapes, and unrelated commands are disabled during a match. Drinkable, splash, and lingering potions, ender pearls, TNT minecarts, TNT, wind charges, cobwebs, crystals, anchors, buckets, rails, and ordinary temporary PvP blocks can be used. Pearls only land inside the playable arena. TNT and TNT minecarts still hurt fighters but never damage the arena. Water, lava, temporary blocks, potion clouds, minecarts, projectiles, and explosives are cleared after every round.
 
 ## Betting
 
