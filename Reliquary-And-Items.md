@@ -110,6 +110,15 @@ After an item is corrupted, it cannot be enchanted, reforged, crafted into anoth
 
 - `Leather from Rotten Flesh` - fill all 9 crafting grid slots with rotten flesh to craft 1 leather. This is a normal shaped recipe, so vanilla crafting tables and autocrafters can use it.
 - `Bell` - craft with 1 iron ingot on top, iron/copper/iron across the middle, and 1 gold ingot on the bottom. This gives players a normal survival path for Bell-based Reliquary recipes.
+- `Cobweb` - place 5 String in an X shape to craft 1 Cobweb.
+
+## Villager Transport and Ownership
+
+- Sneak-right-click an unclaimed villager to pick it up as one non-stackable villager head. Its name, profession, level, trades, biome, and other data stay attached to that item.
+- Place the villager head against a safe block to put the same villager back into the world.
+- Sneak-right-click with any shovel to claim a villager or open its owner menu. Owners can control trading and add trusted trading partners.
+- Sneak-right-click with shears to anchor or release a villager.
+- Pickup and claiming have a 2-second cooldown. Automated villager hoppers and dispenser placement are disabled.
 
 ## PvP Balance Philosophy
 
