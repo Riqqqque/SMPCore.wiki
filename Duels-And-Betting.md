@@ -28,6 +28,8 @@ Viewers outside the arena may also hold a normal item stack and click **Bet Held
 
 Winning bettors split each matching pool in proportion to their stake. If nobody backed one side, the match is cancelled, or the server safely stops the duel, stakes are refunded. Essence over the balance cap and item payouts without an empty slot remain safely pending instead of dropping or disappearing.
 
+The final match winner is announced server-wide in both chat and above the hotbar. Winning bettors also receive their payout result through both channels on Java and Bedrock.
+
 ## Admin Setup
 
 Stand at each point and run:
