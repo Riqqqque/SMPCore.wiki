@@ -93,6 +93,8 @@ Allies are treated as friendly for team-safe plugin systems such as protection c
 
 Player-kill weapon progress never counts against current teammates or allies. Leaving or disbanding a team also keeps every former teammate pair ineligible for one month. A blocked former-teammate kill tells the attacker how much cooldown time remains.
 
+Team hopping is limited separately. Three voluntary team exits within seven days trigger a 24-hour lock during which that player cannot accept a team invite or create another team. Owner-disbanding counts as an exit for the owner; members removed by somebody else's disband are not penalized. Join attempts show the remaining lock time.
+
 ## Team Browser
 
 The team browser is opened from `/teams`, `/team list`, `/team search <name>`, or the main `/menu`.
