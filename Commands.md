@@ -102,6 +102,7 @@ Only the matching class can normally use these. Every class command and alias is
 
 - Veil Assassin: `/smokebomb`
 - Juggernaut: `/unstoppableforce`
+- Sentinel: `/bulwark`
 - Nightshade: `/shadow`, `/nightshadevision on|off|toggle|status`
 - Deadeye: `/deadeyearrows on|off|toggle|status`
 - Stormcaller: `/stormcaller on|off|toggle|status`

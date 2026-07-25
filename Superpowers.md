@@ -19,7 +19,7 @@ The `/powerinfo` menu is sorted from most common to rarest.
 - `Nightshade` - 4.53%. `/shadow toggle`, toggleable night vision, poison hits, invisible gear hiding, and speed while hidden.
 - `Deadeye` - 4.12%. Stronger ranged mark pressure, toggleable arrow preservation, and anti-stealth utility.
 - `Frostborn` - 4.12%. Cold-biome buffs, snowball weakness, stronger chill combat pressure, and defensive retaliation.
-- `Sentinel` - 4.12%. Stronger defensive guard identity.
+- `Sentinel` - 4.12%. Gains four extra hearts. Sneaking projects an eight-block guard aura that visibly grants the Sentinel and nearby teammates Resistance I and Absorption. The braced Sentinel takes 40% less damage, strongly resists knockback, slows down, and weakens or pushes back attackers. `/bulwark` gives the caster Resistance II, Absorption IV, and Regeneration I while nearby teammates receive Resistance I, Absorption II, and Regeneration I for 10 seconds. Bulwark has a three-minute cooldown.
 - `Druid` - 3.70%. Right-click Druid's Grimoire to pick a positive blessing for self and nearby teammates.
 - `Arcanist` - 3.29%. XP, enchanting, luck, durability, and `/arcanebook` book upgrades.
 - `Oathbound` - 3.29%. Keeps solo speed, buffs near teammates, and can be summoned by teammates with `/oathsummon`.
