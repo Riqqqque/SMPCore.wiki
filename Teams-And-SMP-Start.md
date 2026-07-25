@@ -91,7 +91,7 @@ Useful team commands:
 
 Allies are treated as friendly for team-safe plugin systems such as protection checks and private ally glow. They do not get access to your `/tvault`, and your team does not get access to theirs.
 
-Player-kill weapon progress never counts against current teammates or allies. Leaving or disbanding a team also keeps every former teammate pair ineligible for 30 days. Rejoining and leaving again restarts the full 30-day period, so temporarily leaving a team cannot be used to farm weapon upgrades.
+Player-kill weapon progress never counts against current teammates or allies. Leaving or disbanding a team also keeps every former teammate pair ineligible for one month. A blocked former-teammate kill tells the attacker how much cooldown time remains.
 
 ## Team Browser
 

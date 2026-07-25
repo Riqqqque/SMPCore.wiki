@@ -135,7 +135,7 @@ Custom items are allowed to feel powerful, but the plugin tries to avoid one-cli
 
 - `Mjolnir` - every hit calls lightning and adds bonus mace damage. When Thunder Strike is off cooldown, the hit also deals configurable true damage that ignores armor. By default this is 3 hearts of true damage every 12 seconds.
 - `Warden Blade` - its listed 8 damage is the unmodified base hit. Sharpness, Strength, reforges, Veilshift Orbs, awakening, and corruption stack normally. Sound Wave remains a separate 4.5-heart true-damage ability.
-- `Midas Sword`, `Life Stealer`, and `Strength Sword` - player-kill upgrades count only eligible non-team kills. Current teammates, allies, and players who were teammates within the last 30 days cannot provide progress. Life Stealer also requires a new unique eligible victim for each permanent step.
+- `Midas Sword`, `Life Stealer`, and `Strength Sword` - player-kill upgrades count only eligible non-team kills. Current teammates, allies, and recent former teammates cannot provide progress. A blocked former-teammate kill displays the remaining one-month cooldown. Life Stealer also requires a new unique eligible victim for each permanent step.
 
 ## Legendary Limits
 
