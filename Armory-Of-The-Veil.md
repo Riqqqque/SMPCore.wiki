@@ -24,11 +24,11 @@ It adds:
 - `Riftglass Lens` - Asterion the Rift Oracle and Morvessa the Runebloom Witch.
 - `Moonless Halo` - rare Asterion drop.
 - `Depthveil Pearl` - Thalassa the Drowned Veil.
-- `Tideveil Heart` - rare Thalassa drop.
+- `Tideveil Heart` - 70% drop from Thalassa.
 - `Argent Gear` - The Argent Confessor.
 - `Confessor Alloy` - rare Argent Confessor drop.
 - `Briarwake Bark` - The Briarveil Regent.
-- `Briarheart` - rare Regent drop.
+- `Briarheart` - 70% drop from the Briarveil Regent.
 - `Corrupted Essence` - the Corrupted Oathkeeper always drops 2, with a 25% chance for a third. Used at Corruption Anchors.
 - `Corruption Stone` - craftable lower-tier catalyst for non-legendary items.
 
