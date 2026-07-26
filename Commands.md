@@ -93,6 +93,10 @@ Read [Duels and Betting](Duels-And-Betting) before placing a wager.
 - `/warp list` - show every public server warp.
 - `/warp <name>` or `/<name>` - travel to a public warp, such as `/tavern`.
 - `/sethome`, `/home`, `/homes`, `/delhome` - personal homes with safe cross-world travel. `/home` automatically leaves seats or mounts; combat, duel and boss arenas, world borders, and scheduled dimension locks still apply.
+- `/allysethome <name> [ally team]` - team leaders can set an unlimited shared home for one active alliance.
+- `/allyhome <name> [ally team]` - visit a shared alliance home. The ally name is optional when there is only one possible match.
+- `/allyhomes [ally team]` - list the shared homes available through active alliances.
+- `/allydelhome <name> [ally team]` - team leaders can delete a shared alliance home.
 - `/veinminer on|off|status` - toggle or inspect Vein Miner.
 - `/veinminer blocks` - personal vein list.
 - `/veinminer addblock [block]` and `/veinminer removeblock [block]` - edit that list.
