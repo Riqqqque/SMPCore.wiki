@@ -103,6 +103,7 @@ Veil Heart    | Book       | Veil Heart
 
 - Custom enchant books apply through anvils and consume XP levels.
 - Java anvils and the Bedrock-safe custom path use the same validation, level caps, compatibility checks, and one-book consumption rules. Ordinary Bedrock operations use a real server-created anvil rather than an approximate custom calculation.
+- Anvil previews and finished items rebuild their enchant line from the actual result, so existing and newly added enchants always appear together.
 - Custom-enchanted vanilla tools and armor, including Replenish hoes, keep their SMPCore enchants when upgraded in a smithing table. Actual custom relics are still blocked from vanilla crafting and smithing, except Veil armor can use normal armor trims.
 - Custom enchants can be removed safely in a grindstone. Custom books must be ground by themselves so a second item cannot be consumed accidentally.
 - Canceled enchant-table attempts do not grant Replenish or another custom enchant afterward.
