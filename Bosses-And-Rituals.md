@@ -20,20 +20,20 @@ Anyone else in the dungeon becomes a spectator. A participant who dies or leaves
 
 ## Summon costs
 
-Essence is the main repeatable entry stake. The former shrine materials remain as a smaller themed cost, but their bulk quantities are reduced. Only the summoner pays; teammates, allies, and spectators join free.
+Every boss costs Essence plus exactly two themed items: one ritual focus and one catalyst. Only the summoner pays; teammates, allies, and spectators join free.
 
 | Tier | Boss | Essence | Materials |
 |---:|---|---:|---|
-| 1 | The Veilbound Marshal | 25 | 1 Bell, 1 Golden Sword, 1 Soul Sand, 2 Gold Blocks |
-| 2 | Cindervale Arbalest | 40 | 1 Soul Campfire, 1 Bow, 3 Bone Blocks |
-| 3 | The Gloam Matriarch | 60 | 1 Cobweb, 1 Fermented Spider Eye, 1 Moss Block, 2 Black Candles |
-| 4 | The Briarveil Regent | 80 | 1 Mangrove Roots, 1 Spore Blossom, 1 Moss Block, 2 Oak Saplings |
-| 5 | Thalassa the Drowned Veil | 105 | 1 Conduit, 1 Heart of the Sea, 1 Prismarine, 2 Sea Lanterns |
-| 6 | The Argent Confessor | 130 | 1 Anvil, 2 Iron Blocks, 1 Smithing Table |
-| 7 | Asterion the Rift Oracle | 160 | 1 End Rod, 1 Eye of Ender, 1 Purpur Block, 2 End Stone Bricks |
-| 8 | Morvessa the Runebloom Witch | 195 | 1 Brewing Stand, 1 Dragon's Breath, 1 Amethyst Block, 2 Flowering Azalea Leaves |
-| 9 | Noctyr the Veil Warden | 235 | 1 Sculk Shrieker, 1 Echo Shard, 1 Sculk Catalyst, 1 Redstone Block, 2 Soul Lanterns |
-| 10 | Corrupted Oathkeeper | 300 | 1 Respawn Anchor, 1 Nether Star, 1 Crying Obsidian, 2 Magma Blocks, 2 Sculk Catalysts |
+| 1 | The Veilbound Marshal | 25 | 1 Bell, 1 Golden Sword |
+| 2 | Cindervale Arbalest | 40 | 1 Soul Campfire, 1 Bow |
+| 3 | The Gloam Matriarch | 60 | 1 Cobweb, 1 Fermented Spider Eye |
+| 4 | The Briarveil Regent | 80 | 1 Mangrove Roots, 1 Spore Blossom |
+| 5 | Thalassa the Drowned Veil | 105 | 1 Conduit, 1 Heart of the Sea |
+| 6 | The Argent Confessor | 130 | 1 Anvil, 1 Iron Block |
+| 7 | Asterion the Rift Oracle | 160 | 1 End Rod, 1 Eye of Ender |
+| 8 | Morvessa the Runebloom Witch | 195 | 1 Brewing Stand, 1 Dragon's Breath |
+| 9 | Noctyr the Veil Warden | 235 | 1 Sculk Shrieker, 1 Echo Shard |
+| 10 | Corrupted Oathkeeper | 300 | 1 Respawn Anchor, 1 Nether Star |
 
 Only ordinary versions of these materials count. Custom items disguised as a vanilla material cannot be consumed as summon payment.
 
