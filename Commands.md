@@ -58,7 +58,10 @@ Common aliases include `/smpmenu`, `/prefs`, `/lrecipes`, `/familiars`, `/lb`, `
 ### Teams and community
 
 - `/team create "name" [color]` - create a team.
-- `/team invite <player>` - owner invitation.
+- `/team invite <player>` - owner or captain invitation.
+- `/team captain add|remove <member>` - owner-only captain management. Captains can invite and control team damage, but cannot kick or disband.
+- `/team captain list` - show the current captains.
+- `/team damage [on|off|toggle|status]` - owner/captain teammate and ally damage control. Allied PvP only works when both teams opt in.
 - `/team leave` - leave your team.
 - `/team disband` - owner-only team deletion; the vault must be empty.
 - `/team info` - members, owner, color, and allies.

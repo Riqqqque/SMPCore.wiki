@@ -70,7 +70,8 @@ This section is for normal craftable gear, not Veil boss weapons.
 - `Skyhook` - grappling movement with limited uses.
 - `Spelunker's Lantern` - held cave light with Night Vision and Haste I.
 - `Surveyor's Lens` - right-click ore scan with a cooldown.
-- `Mender's Kit` - consumed repair bundle for damaged carried or worn gear.
+- `Mender's Kit` - hold the kit in one hand and a damaged item in the other, then use the kit to repair 35% of that item's maximum durability. One successful repair consumes the kit; invalid or fully repaired targets do not.
+- `Restock Token` - a villager killed by fire or lava drops one. Sneak-right-click a villager with the token to reset every trade's uses, demand, and special price. It is consumed only after a villager with valid trades is restocked.
 - `Faraday's Magnet` - craftable utility magnet. Shift-right-click while holding it to toggle item pulling within 10 blocks.
 
 For the complete upgrade order, orb rules, failure chances, Soul Imprints, Fate Crucible, Runic Loom, and public spawn stations, read [Gear Upgrades and Stations](Gear-Upgrades-And-Stations).

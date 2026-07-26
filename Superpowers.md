@@ -13,14 +13,14 @@ The `/powerinfo` menu is sorted from most common to rarest.
 - `Juggernaut` - 7.41%. Tank identity with extra health, crouch knockback resistance, `/unstoppableforce`, fall slams, and 80% less fall damage.
 - `Verdant` - 7.41%. Crop, wood, healing, and Wand of Mother Nature gameplay.
 - `Titan` - 6.17%. Larger body, extra hearts, heavy melee damage, and lower knockback.
-- `Veil Assassin` - 5.76%. Eight-heart assassin with complete crouch concealment, full-speed crouching and Speed IV while veiled, backstabs, no netherite armor, and `/smokebomb`. Complete concealment hides the player model, equipment, nameplate, and ally marker while leaving them listed in Tab. A successful melee or projectile hit immediately breaks both veil and Smoke Bomb concealment.
+- `Veil Assassin` - 5.76%. Eight-heart assassin with complete crouch concealment, full-speed crouching and Speed IV while veiled, backstabs, and `/smokebomb`. Netherite armor is allowed. Complete concealment hides the player model, equipment, nameplate, and ally marker while leaving them listed in Tab. A successful melee or projectile hit immediately breaks both veil and Smoke Bomb concealment.
 - `Berserker` - 5.76%. Strength fighter with low-health speed and regeneration.
 - `Prospector` - 5.35%. Mining class with haste, underground night vision, 25% extra ore chances, and extra health.
 - `Nightshade` - 4.53%. `/shadow toggle`, toggleable night vision, poison hits, invisible gear hiding, and speed while hidden.
 - `Deadeye` - 4.12%. Stronger ranged mark pressure, toggleable arrow preservation, and anti-stealth utility.
 - `Frostborn` - 4.12%. Cold-biome buffs, snowball weakness, stronger chill combat pressure, and defensive retaliation.
-- `Sentinel` - 4.12%. Gains four extra hearts. Sneaking projects an eight-block guard aura that visibly grants the Sentinel and nearby teammates Resistance I and Absorption. The braced Sentinel takes 40% less damage, strongly resists knockback, slows down, and weakens or pushes back attackers. `/bulwark` gives the caster Resistance II, Absorption IV, and Regeneration I while nearby teammates receive Resistance I, Absorption II, and Regeneration I for 10 seconds. Bulwark has a three-minute cooldown.
-- `Druid` - 3.70%. Right-click Druid's Grimoire to pick a positive blessing for self and nearby teammates.
+- `Sentinel` - 4.12%. Gains four extra hearts. Sneaking projects an eight-block guard aura that visibly grants the Sentinel and nearby teammates Resistance I and Absorption. The aura turns on automatically for nearby participating teammates during boss fights, without crouching. The braced Sentinel takes 40% less damage, strongly resists knockback, slows down, and weakens or pushes back attackers. `/bulwark` gives the caster Resistance II, Absorption IV, and Regeneration I while nearby teammates receive Resistance I, Absorption II, and Regeneration I for 10 seconds. Bulwark has a three-minute cooldown.
+- `Druid` - 3.70%. Right-click Druid's Grimoire and choose two different positive blessings for yourself and nearby teammates. Both blessings share one cast and cooldown.
 - `Arcanist` - 3.29%. XP, enchanting, luck, durability, and `/arcanebook` book upgrades.
 - `Oathbound` - 3.29%. Keeps solo speed, buffs near teammates, and can be summoned by teammates with `/oathsummon`.
 - `Runesmith` - 3.29%. Haste II, better durability protection, and stronger boss-kill repairs.
