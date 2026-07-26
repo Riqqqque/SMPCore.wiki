@@ -25,7 +25,7 @@ Custom enchants use normal gameplay surfaces where possible: enchant table rolls
 - Telekinesis I: tool and weapon enchant. Mining and mob drops go straight into your inventory when space is available. Overflow drops normally.
 - Smelting Touch I: pickaxe enchant. Smelts mined drops when a real cooking recipe exists. Netherrack is intentionally ignored.
 - Wise I-III: pickaxe, sword, and hoe enchant. Gives +15%, +30%, or +40% XP from all sources while held. Breaking or right-click harvesting crops with it drops at least 2 XP.
-- Dash I: sword and axe enchant. Right-click to dash forward. Sneak while right-clicking interactable blocks if you want Dash to trigger instead of opening the block. Current cooldown is 15 seconds and shows above the hotbar.
+- Dash I-III: sword and axe enchant. Each level adds one dash charge. Right-click to dash forward; each spent charge refills after 15 seconds. Sneak while right-clicking interactable blocks if you want Dash to trigger instead of opening the block. Remaining charges and the next refill appear above the hotbar.
 - Frostbite I-II: melee enchant. Hits can briefly slow ordinary enemies. Boss-encounter enemies ignore the control effect.
 - Harvesting I-III: hoe enchant. Mature crops can produce one extra crop drop.
 - Bulwark I-III: armor enchant. Worn pieces reduce incoming damage, capped at 30% total reduction.
@@ -91,7 +91,7 @@ Veil Heart    | Book       | Veil Heart
 
 ## Admin Book Commands
 
-- `/dashbook`
+- `/dashbook [target]` gives Dash I, or use `/dashbook <level> [target]` for Dash I-III.
 - `/doublejumpbook`
 - `/smeltingtouchbook`
 - `/wisebook`
@@ -108,6 +108,6 @@ Veil Heart    | Book       | Veil Heart
 - Canceled enchant-table attempts do not grant Replenish or another custom enchant afterward.
 - Smelting Touch and Silk Touch cannot coexist. The anvil rejects the combination, while legacy conflicts keep Smelting Touch and remove Silk Touch.
 - The Runic Loom refuses conflicted gear before consuming a Runebloom Orb.
-- Dash cooldowns are stored on the player, so relogging does not bypass them.
+- Dash charge timers are stored on the player, so relogging or swapping weapons does not refill them.
 - Boss-crafted enchant books require real Veil boss materials.
 - Boss-crafted enchant books are tracked by the item audit system.
