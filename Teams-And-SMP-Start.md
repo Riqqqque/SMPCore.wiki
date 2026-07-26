@@ -66,7 +66,7 @@ Teams support:
 - A searchable team browser through `/teams`.
 - Team vault storage through `/tvault` or `/teamvault`.
 - Team alliances that count as friendly for protections and ally glow without sharing vaults.
-- Owner-appointed captains who can invite members and control friendly damage without gaining kick, disband, or ownership permissions.
+- Owner-appointed captains who can invite members, control friendly damage, and sever alliances without gaining alliance-creation, kick, disband, or ownership permissions.
 - Teammate damage that is disabled by default. Allied PvP requires both teams to enable it.
 - Owner crown unlocks when team size requirements are met.
 
@@ -88,7 +88,7 @@ Useful team commands:
 - `/team ally add <team>` - request an alliance with another team. Owner only.
 - `/team ally accept <team>` - accept an incoming alliance request. Owner only.
 - `/team ally deny <team>` - deny an incoming alliance request. Owner only.
-- `/team ally remove <team>` - end an alliance. Owner only.
+- `/team ally remove <team>` - end an alliance. Owner or captain.
 - `/team allies` - show allies and pending alliance requests.
 - `/allysethome <name> [ally team]` - set a shared alliance home. Team leader only.
 - `/allyhome <name> [ally team]` - teleport to a shared alliance home.
