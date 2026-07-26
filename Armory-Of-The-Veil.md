@@ -2,7 +2,7 @@
 
 The Armory of the Veil is the boss-forged item path inside `/reliquary`.
 
-Veil gear is the seasonal PvE progression path. Seasonal weapons gain 12-40% damage during custom boss encounters based on rarity and deal 22% less damage to players. Seasonal armor reduces damage from bosses and their adds by 3.5-8.5% per piece; matching full sets gain another 6%, with a 40% total cap. Legendary and mythic systems outside the Armory remain the main PvP chase gear.
+Veil gear is the seasonal PvE progression path. Seasonal weapons gain 12-40% damage during custom boss encounters based on rarity and deal 22% less damage to players. Seasonal armor reduces damage from bosses and their adds by 3.5-8.5% per piece; matching full sets gain another 6%, with a 40% total cap. It also takes half normal durability wear from boss attacks. Failed boss mechanics cause only one normal point of armor wear instead of scaling wear with their lethal damage. Legendary and mythic systems outside the Armory remain the main PvP chase gear.
 
 It adds:
 
