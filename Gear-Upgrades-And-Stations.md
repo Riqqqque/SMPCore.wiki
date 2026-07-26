@@ -121,6 +121,12 @@ Both source legendaries and the core are consumed. The sources are permanently r
 - Gives a 10-second cancel window, then locks for 6 seconds of processing.
 - Accepts gear at any durability, including fully worn items. Damage lowers the return, but valid gear still gives at least its primary scrap.
 - Rejects relics, legendaries, class items, backpacks, and stations.
+- Sneak-right-click the depot to configure hopper behavior:
+  - `Salvageable Gear Only` accepts only items the depot can actually salvage. This is the safe default.
+  - `Accept Everything` uses the depot as ordinary hopper-fed storage and never deletes unsalvageable items.
+  - `Guarded Trash` salvages valid gear and queues ordinary plain junk for deletion after the same 10-second cancel window. Custom, named, enchanted, valuable, data-bearing, and unstackable items are rejected instead of deleted.
+  - `Results-Only Output` allows only marked salvage results to leave through a hopper directly beneath either half of the depot. Side hoppers and stored items stay blocked.
+- Hopper settings are stored on the placed depot and apply to both halves of a Large Salvaging Depot.
 - Holograms use a short range and do not reveal private bases through floors.
 
 ### Agricultural Pylon
